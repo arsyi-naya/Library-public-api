@@ -10,10 +10,10 @@ const options = {
         "API publik untuk manajemen perpustakaan (User, Category, Book, Borrowing) — Capstone Project Bootcamp Neo Telemetri 2026",
     },
     servers: [
-      {
-        url: process.env.SWAGGER_SERVER_URL || "http://localhost:3000",
-        description: "Server aktif",
-      },
+        {
+            url: process.env.BASE_URL || "http://localhost:3000",
+            description: "API Server",
+        },
     ],
     components: {
       securitySchemes: {
